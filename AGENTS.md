@@ -33,7 +33,7 @@ human review only; never publish or rewrite wiki pages automatically.
   intent, and test patched input and output. Prefer focused patch deltas to
   duplicated source files. Never transform upstream source in place or silently
   change mechanics. See `docs/source-preprocessing.md`.
-- Preserve wiki-only notes in `extras.json`, not `metadata.json`. Keep current
+- Preserve wiki-only notes in `notes`, not `metadata.json`. Keep current
   wiki version fields in extras with exact presence rules: omit
   `wiki_game_version` when page has no `game_version`; omit `wiki_dlc_versions`
   for core talents; for DLC talents, use an object of listed DLC fields, or
