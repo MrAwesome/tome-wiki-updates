@@ -1,0 +1,3 @@
+===Notes===
+*The description is wrong about how the talent affects critical hits. Instead of having a chance roll, each critical hit's bonus damage is reduced by that percentage, so at 30% a crit that deals 150% damage would end up dealing 135%.
+**The description is also wrong about the effects removed, only negative physical effects are removed.

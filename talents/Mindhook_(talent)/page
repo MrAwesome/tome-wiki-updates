@@ -15,6 +15,5 @@ Works on enemies up to {{ctl|10|3|7}} squares away.
 
 The cooldown decreases, and the range increases, with additional talent points spent.
 
-''Note: Affected enemies have a chance to be dazed based on your mindpower.''
 |avail.escorts=[[Escorts#Sun_Paladin_.28Arcane.29|Sun Paladin (Arcane)]] ([[Escorts#Betraying_to_Zigur|Betray Escort to Zigur]]), via revealing the locked {{c|Augmented Mobility}} category
 }}

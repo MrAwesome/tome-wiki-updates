@@ -10,5 +10,4 @@
 |use_speed=Instant
 |desc=
 While activated, your basic {{t|Shoot}} talent now fires 3 sling bullets, each dealing {{ctwd|10|60%}} Ranged damage, at a cost of 25 Stamina per attack.
-'''Note''': This means each use of {{t|Shoot}} will attempt to fire 3 bullets, at 25 Stamina ''per bullet'', for a total of 75 Stamina if all three fire.
 }}

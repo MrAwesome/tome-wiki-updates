@@ -1,0 +1,6 @@
+----
+'''''Warning''': The split chance does not work exactly as advertised in this talent's description.
+
+* If the damage taken is less than 1/3 of current health, then the chance to split equals the percent of your health lost times {{cl|{{ctstd|Cun|10|400}}|100|0.6|0|1.83|234}}. This is the value displayed in the talent's description.
+* If the damage taken is is more than 1/3 of your current life, then the chance to split equals {{cl|{{ctstd|Cun|10|400}}|100%|20|0|61%|234}}. This is exactly 1/3 of the split chance multiplier seen in the talent's description.
+----

@@ -11,7 +11,6 @@
 Carve 40 to 80 alchemist gems out of a natural gemstone.<br />
 Alchemists gems are used for many other spells, and each gem type creates a different effect.
 
-''Note: This talent is granted upon learning [[Stone alchemy (category)|Stone Alchemy]]/[[Extract gems (talent)|Extract Gems]]. It cannot be unlearned by itself, nor can it be improved beyond level 1.''
 |avail.classes=[[Alchemist]], [[Stone Warden]]
 |avail.escorts=[[Escorts#Alchemist_.28Arcane.29|Alchemist (Arcane)]] (Normal Escort Reward), via revealing the locked {{c|Stone Alchemy}} category
 }}

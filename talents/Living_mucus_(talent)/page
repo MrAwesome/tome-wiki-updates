@@ -18,17 +18,5 @@ You may have up to {{css|Cun|0.5|5}} Mucus Oozes active at any time (based on yo
 Any time you deal a mental critical, the remaining time on all of your Mucus Oozes will increase by 2.
 
 The spawn chance increases with your Mindpower.
-----
-Mucus Oozes will have the following talent and stats:
-
-'''Slime Spit''': Spits a beam of slime doing {{ctmd|8|110}} slime damage up to a range of 6. Talent level is equal to raw talent level of '''Living Mucus'''. Does not damage friendly units.
-
- Str:    10
- Dex:    10
- Con:    {{cts|0.8|4|0.75}}
- Mag:    3
- Wil:    {{css|Wil|10|100|0.75}}
- Cun:    {{css|Cun|10|100|0.75}}
- G. Spd: 70%
 
 }}

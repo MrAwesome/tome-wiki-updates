@@ -11,5 +11,4 @@ Increases Physical Power by 30, and increases weapon damage by (29.8 * √Talent
 You now also use your [[Magic]] in place of [[Strength]] when equipping weapons and ammo as well as when calculating weapon damage.
 These bonuses override rather than stack with weapon mastery, dagger mastery, and bow mastery.
 
-''Note: The prodigy [[Arcane_might_(talent)|Arcane Might]] stacks additively with this, so a weapon that normally scales off 100% Strength would have 150% Magic scaling instead with both these active.''
 }}

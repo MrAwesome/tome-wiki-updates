@@ -13,7 +13,6 @@
 
 ''Effects'': While this talent is sustained, the player character's appearance is replaced with an image of a pirate, and the player character says pirate lines when the talent is activated, deactivated, or when they kill an enemy. Every tenth enemy killed with this talent sustained, the player gains 2 gold. (Additionally, anything else that calls gainExp can trigger it, e.g. losing experience from {{Blight|regressive blight}} damage.) When the talent is first activated, the player gains the [[achievement]] '''Ay ay captain!'''.
 
-'''Warning''': If you save and close the game while Yarrrr!! is active, your character will be invisible when you next load the saved game. This can be avoided by disabling it before you quit and enabling it when you restart. If it does happen, it can be fixed by disabling Yarrrr!!, saving, and reloading.
 }}
 
 [[Category: Online Events]]

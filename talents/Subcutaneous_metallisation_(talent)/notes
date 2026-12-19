@@ -1,0 +1,5 @@
+===Notes===
+*It only triggers when a single hit takes you from above 50% life to below 50% life. It will not trigger if you are already at or below 50% life.
+*The hit that triggers the effect is not reduced.
+*The reduction equals your Constitution (rounded down) at the moment it triggers. It doesn't change during the effect.
+*The reduction applies separately to each instance of damage, after resistances.

@@ -1,0 +1,3 @@
+===Notes===
+*The shield can [[Critical|critically hit]] as a spell. After your shield is calculated and a crit is rolled, the final result is boosted by your critical multiplier (50% by default).
+*If the teleport fails (e.g. under [[Dimensional anchor (talent)|Dimensional anchor]]), the Insanity, cooldown, and turn are all still spent while the rift stays.

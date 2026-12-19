@@ -12,5 +12,4 @@
 |desc=
 Release a burst of sunlight beams at {{cts|1|5}} random foes in radius 10, dealing {{ctspd|10|250}} damage to all foes hit and increasing your bonus light damage by {{ctl|100%|40|70%}} of your bonus darkness damage for 4 turns.
 
-''Note: the damage bonus is applied first, so the subsequent damage dealt will benefit from it''
 }}

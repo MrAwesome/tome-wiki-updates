@@ -22,5 +22,4 @@ Miasma duration does not increase on re-apply.
 
 When a creature survives the miasma it becomes immune to it for 9 turns.
 
-''Note: The duration seems to be 3 turns, not 5 turns. "Miasma duration does not increase on re-apply" means that each time the talent is triggered the duration is set to 3 turns, rather than having 3 turns added onto the current duration.''
 }}

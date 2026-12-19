@@ -27,10 +27,5 @@ At raw talent level 2, it allows you to wear shields.
 
 At raw talent level 3, it allows you to wear massive plate armour.
 
-''Note 1: the base armour hardiness is 45%''
-
-''Note 2: wearing heavy or massive armour will interfere with stealth, and [[Brawler]]s will be unable to perform many of their talents in massive armour''
-|avail=Note that both [[Adventurer]] and [[Wanderer]] classes begin with {{c|Combat Training}} unlocked
-|avail.classes=It would be easier to list the classes that ''don't'' have it by default: The entire {{mc|Mage}} metaclass—[[Alchemist]], [[Archmage]], [[Necromancer]]; plus [[Doomed]], [[Corruptor]], [[Anorithil]], [[Oozemancer]], [[Paradox Mage]], and [[Solipsist]]
 |avail.shops=[[Last Hope]] ([[Age of Ascendancy]]), [[Kruk Pride]] ([[Embers of Rage]])
 }}

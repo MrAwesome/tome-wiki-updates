@@ -1,0 +1,5 @@
+<!-- The game's own weird wording. -->
+
+===Notes===
+*The two extra cross-tier effects use the same power as the original one, but each is checked against its own save. They are attempted even if the original effect fails to apply.
+*Incoming Disasters cannot be resisted, and it also works for cross-tier effects caused by your allies.

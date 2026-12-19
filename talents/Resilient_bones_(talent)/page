@@ -9,5 +9,4 @@
 |desc=
 Your undead bones are very resilient, reducing the duration of all detrimental effects on you by {{ctl|100%|10|41.7%}}. 
 
-''Note: the duration reduction is rounded down. An effect with duration 2 will still generally have duration 2 after resilient bones at 40% is applied. ''
 }}

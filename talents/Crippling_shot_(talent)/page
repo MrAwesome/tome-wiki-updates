@@ -15,5 +15,4 @@ You fire a crippling shot, doing {{cTWD|100|150%}} damage and reducing your targ
 The status power and status hit chance improve with your Accuracy.
 The slow effect scales as (Accuracy * 0.15 * Talent Level)% within the given bounds.
 
-''Note: Be careful of overinvesting in this talent as the slow effect is capped at 40%. This cap will be reached with accuracies of 267, 133, 89, 67, 53 for talent levels 1 through 5 respectively.''
 }}

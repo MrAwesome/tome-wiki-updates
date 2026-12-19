@@ -1,0 +1,15 @@
+{| class="wikitable"
+! Talent Level !! Cooldown Reduction
+|-
+| 1 || {{#expr:floor((100*1)/(1+7.5))}}%
+|-
+| 2 || {{#expr:floor((100*2)/(2+7.5))}}%
+|-
+| 3 || {{#expr:floor((100*3)/(3+7.5))}}%
+|-
+| 4 || {{#expr:floor((100*4)/(4+7.5))}}%
+|-
+| 5 || {{#expr:floor((100*5)/(5+7.5))}}%
+|-
+| 6 || {{#expr:floor((100*6)/(6+7.5))}}%
+|}

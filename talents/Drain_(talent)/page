@@ -17,20 +17,4 @@ The amount of vim regained depends on the target's rank (higher ranks give more 
 
 The effect will increase with your Spellpower.
 
-''Vim returned is damage * 0.2 * size_multiplier'' (see below for multiplier)
 }}
-
-{| class=wikitable
-! Rank !! Multiplier !! Monster Type
-|-
-| 1 || 0.7 || Normal
-|-
-| 2 || 1 || Rare
-|-
-| 3 || 1.2 || Unique
-|-
-| 3.2 || 1.2 || Boss
-|-
-| 3.5 || 2.2 || Elite Boss
-|-
-|}

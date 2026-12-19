@@ -13,9 +13,8 @@ All mind criticals reduce the remaining cooldown of a random {{ct|Wild-Gift|wild
 
 All physical criticals reduce the remaining cooldown of a random {{ct|technique}} or {{ct|cunning}} talent by 2.
 
-''If [[Embers of Rage]] is enabled:'' All steamtech criticals reduce the remaining cooldown of a random {{ct|steamtech}} talent by 1.
+All steamtech criticals reduce the remaining cooldown of a random {{ct|steamtech}} talent by 1.
 
 This can only happen once per turn, and cannot affect the talent that triggers it.
 
-'''''Warning''': Talents not in the specified categories are unaffected by this prodigy. In particular, all {{ct|Demented}} talents will see no benefit.''
 }}

@@ -15,5 +15,4 @@ Light damage slows the target by 0.1% per point of damage dealt for 3 turns, up 
 
 Dark damage creates an effect at the tile for 3 turns which deals {{cts|7.5|15%}} of the damage dealt each turn. It will be refreshed as long as the target continues taking damage from it or another source while Twilit Echoes is active, dealing its remaining damage over the new duration as well as the new damage.
 
-''Note: seems unfinished and currently unused. Listed as the second talent in Celestial/Void and uses requirements that match that, but it's probably supposed to be the third because another 2nd talent exists and a 3rd does not.''
 }}

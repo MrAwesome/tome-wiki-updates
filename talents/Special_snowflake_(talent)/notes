@@ -1,0 +1,3 @@
+''Effects: Pulls the target to the user (without checking any resists or saves), then deals {{ctspd|5|140}} {{Cold}} damage that can crit, and attempts to daze (using Spellpower).''
+
+''Has no effect if the target never moves, or if they are already stunned.''

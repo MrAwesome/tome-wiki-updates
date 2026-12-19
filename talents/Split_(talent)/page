@@ -15,5 +15,4 @@ The target enemy will be partially removed from the normal flow of time for {{ct
 
 While active, you form the frayed threads of their timeline into a temporal clone of them for the same duration, which assists you in combat. This clone is identical, but has (20 + {{ctl|40|5|20}})% reduced life and deals (40 + {{ctl|40|5|20}})% damage.
 
-''Note: the in game description has a typo where the damage taken by the victim is "reduced by X%", but the code actually implements "reduced to X%"''
 }}

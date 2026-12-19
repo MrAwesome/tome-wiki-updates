@@ -19,8 +19,4 @@ It may ricochet up to {{cts|0.8|4.5|log}} times (or until it misses) within rang
 
 Your shot deals {{ctwd|60|140%}} weapon damage on its first strike, but loses {{ctl|0%|35|12%}} damage and ({{ctl|0|0.44|0.15}} * Steamgun Accuracy) ({{ctl|0%|44|15%}}) accuracy with each bounce.
 
-''Note: The ricochet shots will indiscriminately target enemies, and can hit allies along the way.''
-
-''Note: The listed accuracy loss per bounce is for your main-hand steamgun.''
-
 }}

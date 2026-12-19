@@ -1,0 +1,5 @@
+===Notes===
+*Paranoid uses a hidden counter with a randomized starting number rather than a separate attack roll each turn. Each time the target acts, the listed chance is added to the counter, halved if it saves against your Mindpower. When the counter exceeds 100, it removes 100 and the target attempts to attack an adjacent creature.
+**Spreading Paranoia requires a successful hit, followed by the victim failing its fear immunity check and mental save. It can't spread back to the caster.
+*The fear is chosen from those the target does not already have. A target can have all four fears at once.
+*The initial damage and Terrified damage values are rounded down before being divided by 2. Terrified's cooldown increase is also rounded down.

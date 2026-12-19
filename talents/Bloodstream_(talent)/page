@@ -18,5 +18,3 @@ All [[Effect#Bleeding|bleeding]] wounds durations are increased by {{ctl|4|1|2}}
 When this happens a gush of blood is projected in a narrow cone of radius 4, dealing {{ctstmd|50|230}} physical damage to all creatures.
 The power and damage improves with your Steampower.
 }}
-
-NOTES: 3 turn duration increase breakpoint is at effective talent level 9.

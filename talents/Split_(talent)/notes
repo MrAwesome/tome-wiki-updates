@@ -1,0 +1,1 @@
+''Note: the in game description has a typo where the damage taken by the victim is "reduced by X%", but the code actually implements "reduced to X%"''

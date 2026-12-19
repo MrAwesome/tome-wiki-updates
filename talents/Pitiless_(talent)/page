@@ -9,11 +9,8 @@
 |range=7
 |cooldown={{ctl|10|46|30}}
 |use_speed=Instant
-|desc=You launch a mental assault on the target.<br \> The assult<!-- The game's own typo. --> increases the cooldown of any already cooling down talents by {{cts|1|5|log}}, the duration of any magical, physical or mental detrimental effects by {{cts|2|6|log}} (max 4x duration) and decreases the duration of any magical, physical or mental beneficial effects by {{cts|1|5|log}}.
+|desc=You launch a mental assault on the target.<br \> The assult increases the cooldown of any already cooling down talents by {{cts|1|5|log}}, the duration of any magical, physical or mental detrimental effects by {{cts|2|6|log}} (max 4x duration) and decreases the duration of any magical, physical or mental beneficial effects by {{cts|1|5|log}}.
 |avail.races=[[Doomelf]]
 }}
-===Notes===
-*The three values are rounded down, and the cooldown is rounded up.
-*The target gets no save against any part of the assault.
 
 <noinclude>[[Category: Ashes of Urh'Rok]]</noinclude>

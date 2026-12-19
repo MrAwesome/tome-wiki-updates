@@ -13,7 +13,7 @@ Also, when you end a Hymn, you will gain a buff of a type based on which Hymn yo
 
 {{t|Hymn of Shadows}} increases your movement speed by {{ctspd|300|600}}% for one turn.
 
-{{t|Hymn of Detection}} makes you invisible (power {{ctspd|20|30}}) for {{ctspd|5|10}} turns. ''Note: This invisibility has a 40% penalty to your damage dealt.''
+{{t|Hymn of Detection}} makes you invisible (power {{ctspd|20|30}}) for {{ctspd|5|10}} turns.
 
 {{t|Hymn of Perseverance}} grants a damage shield (power {{ctspd|50|500}}) for {{ctspd|5|10}} turns.
 }}

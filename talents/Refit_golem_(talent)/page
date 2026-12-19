@@ -13,8 +13,4 @@ Take care of your golem:
 *If it is alive but hurt, you will be able to repair it with 2 alchemist gems for (44 + {{ctl|20%|0.8|3.3%}} * Golem Max Life + {{ctspd|15|550}}) life.
 :The repair amount scales with your {{t|Golem Power}} talent level, and uses an effective spellpower equal to the average of your spellpower and the gem's spellpower (20/35/50/65/70 per tier).
 
-''Notes: 
-* You will learn this talent automatically upon learning {{t|Golem Power}}.
-* The healing of an active golem does not need line of sight.
-''
 }}

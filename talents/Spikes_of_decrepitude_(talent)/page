@@ -18,7 +18,4 @@ A foe can only be hit by one spike per turn.
 
 If your life is below 1, the spikes also reduce all damage done by the targets by {{ctl|50%|8|25%}}.
 
-''Note: this talent will only target enemies within radius 10''
-
-''(This ability only works if you have 0 infusions on, it is not stated)''
 }}

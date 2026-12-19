@@ -19,6 +19,4 @@ The strength of the damage shield as a percentage of the heal value is {{cl|comb
 
 The shield value will increase with your Spellpower.
 
-'''Note''': Combat spell damage here is defined as: {{ctspd|5|500}}
-
 }}
