@@ -8,6 +8,9 @@ permissions:
   - action: external_directory
     resource: "/tmp/opencode/talent-notes-extraction/*"
     effect: allow
+  - action: external_directory
+    resource: "/tmp/opencode/talent-notes-extraction-remaining/*"
+    effect: allow
   - action: shell
     resource: "*"
     effect: deny
@@ -43,7 +46,10 @@ present, and `talents/<slug>/notes` when it exists. Check:
   after engine sentences, parenthetical notes, label-less standalone italics,
   lifecycle/history prose outside the Ability box (including inside
   `<noinclude>`), outside footnotes/tables/images/appendix bullets, field notes
-  like `|avail=Note that ...`, HTML comments, and `{{verify}}` tags.
+  like `|avail=Note that ...`, and HTML comments. Compare standalone italic
+  fragments in `desc` against `tometips-*`; human condition annotations absent
+  from the engine baseline must not be missed. Verify-only `{{verify}}`
+  candidates belong in `none` with no sidecar; leave the marker in `page`.
 - For `status: notes`, nothing engine-origin was extracted. Compare with
   `tometips-*` when available and reject engine description text that merely
   contains `Note`/`Warning` (the known examples are in the extractor prompt and

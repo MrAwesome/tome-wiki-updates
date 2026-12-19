@@ -6,13 +6,25 @@ permissions:
     resource: "*"
     effect: deny
   - action: edit
-    resource: "~/code/tome-wiki-updates/talents/*/notes"
+    resource: "talents/*/notes"
+    effect: allow
+  - action: edit
+    resource: "**/talents/*/notes"
+    effect: allow
+  - action: edit
+    resource: "/home/glenn/code/tome-wiki-updates/talents/*/notes"
     effect: allow
   - action: edit
     resource: "/tmp/opencode/talent-notes-extraction/*"
     effect: allow
+  - action: edit
+    resource: "/tmp/opencode/talent-notes-extraction-remaining/*"
+    effect: allow
   - action: external_directory
     resource: "/tmp/opencode/talent-notes-extraction/*"
+    effect: allow
+  - action: external_directory
+    resource: "/tmp/opencode/talent-notes-extraction-remaining/*"
     effect: allow
   - action: shell
     resource: "*"
@@ -51,7 +63,10 @@ Extract human-authored note content in every presentation form, including:
 - Parenthetical annotations such as `* (Note: ...)`.
 - Label-less human annotations presented as standalone italic blocks or lines.
   Some standalone italics are engine flavor text already present in
-  `tometips-*`; do not extract those.
+  `tometips-*`; do not extract those. Compare every standalone italic fragment
+  in `desc` against `tometips-*`: human condition annotations absent from the
+  engine baseline (including short italic clauses before an engine sentence)
+  must be extracted.
 - Human-added lifecycle/history prose outside the Ability box (removed/no longer
   used/swapped/replaced notices). For notes wrapped in
   `<noinclude>...</noinclude>`, extract the inner note text verbatim; do not
@@ -60,8 +75,11 @@ Extract human-authored note content in every presentation form, including:
   tables, image/caption blocks, extra item-synergy bullets, and similar prose.
 - Notes inside other Ability-box fields, e.g. `|avail=Note that ...`: extract
   the note text (`Note that ...`) verbatim, not the field name.
-- Human-written comments/tags lost on rewrite, such as HTML comments
-  (`<!-- The game's own typo. -->`) and `{{verify}}` annotations.
+- Human-written comments lost on rewrite, such as HTML comments
+  (`<!-- The game's own typo. -->`) and annotations attached to a real note.
+  Treat `{{verify}}` separately: if `{{verify}}` is the only candidate, do not
+  create a `notes` sidecar; record the page as `none` with a verify-only reason
+  and leave the marker in `page` for later cleanup tracked in `TODO.md`.
 - Human-added unlabeled appendices inside `desc` when clearly wiki-only, such
   as `Living_mucus`'s `----` stats block or `Trap_mastery`'s trap lists.
 
@@ -76,6 +94,9 @@ Extract human-authored note content in every presentation form, including:
   whose only candidate is engine-origin text.
 - In-game "lore note" references or other uses of the word "note" that are not
   page notes.
+- Verify-only candidates: do not create a `notes` file solely for `{{verify}}`.
+  Leave the marker in `page` and report the page as `none` with a verify-only
+  reason.
 - Category links, `<noinclude>` wrappers containing only categories, metadata,
   template field syntax, or lone punctuation such as `:`.
 - A pointer sentence that only references a note extracted separately, such as
