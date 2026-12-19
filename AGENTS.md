@@ -50,5 +50,9 @@ human review only; never publish or rewrite wiki pages automatically.
   subagent. Treat its output as a draft; verify material mechanics against
   source where feasible and flag uncertainty rather than implying false
   precision.
+- For the one-time verbatim wiki-note sidecar extraction, use
+  `docs/talent-note-extraction.md` with the `talent-notes-extractor` and
+  `talent-notes-auditor` subagents.
 
-See `README.md` and `docs/renderer-subagent-review.md` for workflows.
+See `README.md`, `docs/renderer-subagent-review.md`, and
+`docs/talent-note-extraction.md` for workflows.
