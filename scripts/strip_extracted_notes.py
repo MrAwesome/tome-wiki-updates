@@ -67,45 +67,93 @@ def _remove_interval(text: str, start: int, end: int) -> str:
     if before and before[-1] in " \t":
         if after and after[0] in " \t":
             before = before[:-1]
-        elif after == "" or after[0] == "\n":
+        elif after == "" or after[0] == "\n" or after[0] in ".,;:!?)]}":
             before = before.rstrip(" \t")
     elif (before == "" or before.endswith("\n")) and after and after[0] in " \t":
         after = after.lstrip(" \t")
     return before + after
 
 
+def _occurrence_weight(page_text: str, start: int) -> int:
+    """Prefer occurrences in description/non-field text when duplicates exist."""
+    line_start = page_text.rfind("\n", 0, start) + 1
+    prefix = page_text[line_start:start].lstrip(" \t")
+    if prefix.startswith("|") and "=" in prefix:
+        field_name = prefix[1:].split("=", 1)[0].strip().lower()
+        if field_name != "desc":
+            return 0
+    return 1
+
+
 def find_note_intervals(page_text: str, blocks: list[str]) -> list[tuple[int, int]]:
     if not blocks:
         raise NoteStripError("blocks must be non-empty")
-    counts = Counter(blocks)
-    intervals: list[tuple[int, int]] = []
-    for block, expected_count in counts.items():
+    all_candidates: list[list[tuple[int, int, int]]] = []
+    for block in blocks:
         if not block or block != block.strip():
             raise NoteStripError("block is empty or not outer-trimmed")
-        occurrences: list[tuple[int, int]] = []
+        candidates: list[tuple[int, int, int]] = []
         cursor = 0
         while True:
             index = page_text.find(block, cursor)
             if index < 0:
                 break
-            occurrences.append((index, index + len(block)))
-            cursor = index + 1
-        if expected_count == 1:
-            if len(occurrences) != 1:
-                raise NoteStripError(
-                    f"expected exactly one occurrence of block, found {len(occurrences)}"
-                )
-            intervals.extend(occurrences)
-        elif len(occurrences) == expected_count:
-            intervals.extend(occurrences)
-        else:
-            raise NoteStripError(
-                f"block appears {len(occurrences)} times but audit has {expected_count} copies"
+            candidates.append(
+                (index, index + len(block), _occurrence_weight(page_text, index))
             )
-    intervals.sort()
-    for (_, prev_end), (next_start, _) in zip(intervals, intervals[1:]):
-        if next_start < prev_end:
-            raise NoteStripError("note block intervals overlap")
+            cursor = index + 1
+        if not candidates:
+            raise NoteStripError("extracted block is not a page substring")
+        all_candidates.append(candidates)
+
+    # DP over ordered, non-overlapping occurrence assignments. Prefer non-field
+    # occurrences; reject tied best assignments rather than guessing.
+    dp: list[list[tuple[int, int, int | None]]] = []
+    for i, candidates in enumerate(all_candidates):
+        row: list[tuple[int, int, int | None]] = []
+        for j, (start, end, weight) in enumerate(candidates):
+            if i == 0:
+                row.append((weight, 1, None))
+                continue
+            best_score: int | None = None
+            ways = 0
+            best_prev: int | None = None
+            for k, prev_start, prev_end, prev_weight in [
+                (k, c[0], c[1], dp[i - 1][k][0]) for k, c in enumerate(all_candidates[i - 1])
+                if dp[i - 1][k][1] > 0
+            ]:
+                if prev_end > start:
+                    continue
+                score = prev_weight + weight
+                prev_ways = dp[i - 1][k][1]
+                if best_score is None or score > best_score:
+                    best_score = score
+                    ways = prev_ways
+                    best_prev = k
+                elif score == best_score:
+                    ways = min(2, ways + prev_ways)
+            if best_score is None:
+                row.append((0, 0, None))
+            else:
+                row.append((best_score, ways, best_prev))
+        dp.append(row)
+
+    last_row = dp[-1]
+    best_score = max((score for score, ways, _ in last_row if ways > 0), default=None)
+    if best_score is None:
+        raise NoteStripError("no ordered non-overlapping occurrence mapping for blocks")
+    winners = [j for j, (score, ways, _) in enumerate(last_row) if ways > 0 and score == best_score]
+    total_ways = sum(dp[-1][j][1] for j in winners)
+    if total_ways != 1:
+        raise NoteStripError("ambiguous note block mapping (multiple valid occurrence assignments)")
+
+    intervals: list[tuple[int, int]] = []
+    j = winners[0]
+    for i in range(len(blocks) - 1, -1, -1):
+        start, end, _ = all_candidates[i][j]
+        intervals.append((start, end))
+        j = dp[i][j][2]
+    intervals.reverse()
     return intervals
 
 
@@ -114,9 +162,11 @@ def strip_page(page_text: str, blocks: list[str]) -> tuple[str, int]:
     result = page_text
     for start, end in reversed(intervals):
         result = _remove_interval(result, start, end)
-    for block in blocks:
-        if block in result:
-            raise NoteStripError("extracted block still present after strip")
+    selected_counts = Counter(page_text[start:end] for start, end in intervals)
+    for block, selected in selected_counts.items():
+        removed = page_text.count(block) - result.count(block)
+        if removed < selected:
+            raise NoteStripError("selected extracted block occurrence remains after strip")
     if not result.strip():
         raise NoteStripError("strip would leave an empty page")
     if page_text.endswith("\n") and not result.endswith("\n"):
@@ -183,7 +233,10 @@ def strip_batch_notes(
         for block in blocks:
             if block not in original:
                 raise NoteStripError(f"{slug}: extracted block is not a page substring")
-        updated, count = strip_page(original, blocks)
+        try:
+            updated, count = strip_page(original, blocks)
+        except NoteStripError as exc:
+            raise NoteStripError(f"{slug}: {exc}") from exc
         if updated != original:
             if write:
                 page_path.write_bytes(updated.encode("utf-8"))

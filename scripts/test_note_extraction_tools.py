@@ -49,6 +49,39 @@ class StripNotesTests(unittest.TestCase):
         self.assertEqual(result, "abc\n")
         self.assertEqual(count, 3)
 
+    def test_nested_substring_blocks_map_to_non_overlapping_occurrences(self):
+        page = "Gain 5 * {{x}} energy and 0.5 * {{x}} crit.\n"
+        result, count = strip_extracted_notes.strip_page(
+            page, ["5 * {{x}}", "0.5 * {{x}}"]
+        )
+        self.assertEqual(result, "Gain energy and crit.\n")
+        self.assertEqual(count, 2)
+
+    def test_field_duplicate_preserved_while_desc_occurrences_removed(self):
+        page = (
+            "|range=2 + level (maximum 8)\n"
+            "|desc=radius (2 + level) squares (maximum 8) for 3 turns (maximum 8).\n"
+        )
+        result, count = strip_extracted_notes.strip_page(
+            page,
+            ["(2 + level)", "(maximum 8)", "(maximum 8)"],
+        )
+        self.assertEqual(
+            result,
+            "|range=2 + level (maximum 8)\n"
+            "|desc=radius squares for 3 turns.\n",
+        )
+        self.assertEqual(count, 3)
+
+    def test_single_block_prefers_non_field_occurrence(self):
+        page = "|range=floor({{x}})\n|desc=radius floor({{x}}) must pass.\n"
+        result, count = strip_extracted_notes.strip_page(page, ["floor({{x}})"])
+        self.assertEqual(
+            result,
+            "|range=floor({{x}})\n|desc=radius must pass.\n",
+        )
+        self.assertEqual(count, 1)
+
     def test_missing_or_ambiguous_block_fails_closed(self):
         with self.assertRaises(strip_extracted_notes.NoteStripError):
             strip_extracted_notes.strip_page("abc\n", ["missing"])
