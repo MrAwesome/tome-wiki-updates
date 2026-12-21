@@ -16,7 +16,5 @@ For every detrimental effect on the target you deals {{ctspd|30|300}} frostdusk 
 
 The diminishing returns on damage bonus works this way:
 
-Total Damage = {{ctspd|30|300}} * ( 1 + 1.5 * log<sub>10</sub>( Number of Detrimental Effects on Target ) )
-
 Damage increases with your Spellpower.
 }}

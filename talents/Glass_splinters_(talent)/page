@@ -11,7 +11,7 @@
 |travel_speed = 
 |use_speed = Weapon
 |desc = 
-Smash your target with a splintering glass attack doing ({{ctwd|0.7|2}} * 100)% arcane weapon damage.
+Smash your target with a splintering glass attack doing arcane weapon damage.
 
 If this attack hits the target will have glass splinters for 6 turns.
 

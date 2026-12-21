@@ -24,7 +24,7 @@ Glyph effects will scale with your Spellpower.
 
 Available glyphs are:
 
-'''Glyph of Sunlight''':  Bind sunlight into a glyph. When triggered it will release a brilliant light, dealing light damage if you know {{t|Glyphs of Fury}}, and healing you for {{ctspd|1|100}} (no crit).
+'''Glyph of Sunlight''':  Bind sunlight into a glyph. When triggered it will release a brilliant light, dealing light damage if you know {{t|Glyphs of Fury}}, and healing you for {{ctspd|1|100}}.
 
 '''Glyph of Moonlight''':  Bind moonlight into a glyph. When triggered it will release a fatiguing darkness, dealing darkness damage if you know {{t|Glyphs of Fury}}, and reducing the foes damage dealt by {{ctspd|40|80}}% for 2 turns.
 

@@ -13,7 +13,7 @@
 |travel_speed = Instantaneous
 |use_speed = Spell
 |desc =
-You rend the very essence of the target, drawing on their life and converting it to void stars. The target takes {{ctspd|40|320}} damage, half darkness and half temporal, and you gain {{cts|1|2}} void stars (rounded down, max 2).
+You rend the very essence of the target, drawing on their life and converting it to void stars. The target takes {{ctspd|40|320}} damage, half darkness and half temporal, and you gain {{cts|1|2}} void stars.
 
 The damage will increase with your Spellpower. 
 }}

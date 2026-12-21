@@ -12,9 +12,5 @@ Lay a trap that explodes in a radius of 2, blinding or dazing anything caught in
 
 All foes caught inside take (20 + {{css|Cun|0.167|1.667}} * Trap Power) physical damage.
 
-Trap Power is determined by your raw talent level in {{t|Trap Mastery}}.
-
-The trap will last for a duration of (5 + {{t|Trap Mastery}} Level) turns or until it is triggered.
-
 High level {{t|Lure}} can trigger this trap.
 }}

@@ -13,8 +13,8 @@ Summon a Spider to harass your foes. Spiders can poison your foes and throw webs
 The Spider will last for a duration of {{cs|(Talent Level)|5|0|10|5}}.
 
 It will receive the following stats:
-*Strength: 10 + {{cts|2|10|0.75}}
-*Dexterity: 15 + 2 * Mindpower * {{cts|0.2|1|0.75}}
+*Strength:
+*Dexterity:
 *Constitution: 10
 *Willpower: 18
 

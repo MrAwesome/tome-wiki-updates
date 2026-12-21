@@ -10,7 +10,7 @@
 |use_speed=Global Speed
 |desc=
 Explosive Steam Engine vapour now lingers for 5 turns.
-Each turn, bleeding foes inside the cloud will take ({{ctstmd|20|400}}/5) fire damage.
+Each turn, bleeding foes inside the cloud will take fire damage.
 
 Any steamtech-using creature will also regenerate {{cts|1|5}} additional steam per turn while inside the cloud.
 

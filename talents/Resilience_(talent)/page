@@ -6,7 +6,7 @@
 |require={{TalentReq/GiftsReq3}}
 |use_mode=Passive
 |desc=
-Improves all your summons' Constitution by {{cts|2|10|0.75}}, and adds (Talent Level) effective talent levels to your summon talents to determine your summons' lifetime.
+Improves all your summons' Constitution by {{cts|2|10|0.75}}, and adds effective talent levels to your summon talents to determine your summons' lifetime.
 
 The {{t|Jelly}}'s constitution is improved by {{cts|3|15|0.75}} instead.
 }}

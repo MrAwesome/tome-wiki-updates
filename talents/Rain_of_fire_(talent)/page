@@ -11,7 +11,7 @@
 |desc=
 You unleash the fury of the Spellblaze, constantly draining your vim.
 
-While this spell is active, at most two meteors will fall near you per turn, dealing {{ctspd|5|1000}} / 10 physical and {{ctspd|5|1000}} / 10 fire damage in radius 2.
+While this spell is active, at most two meteors will fall near you per turn, dealing physical and fire damage in radius 2.
 
 This spell is disabled automatically on rest or run.
 

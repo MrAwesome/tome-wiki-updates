@@ -8,7 +8,7 @@
 |cost=50 Mana
 |cooldown=30
 |desc=
-Surround yourself with Pure Aether, increasing all your arcane damage by (2 * Raw Talent Level)% and ignoring {{ctl|100%|17|50%|raw}} arcane resistance of your targets.
+Surround yourself with Pure Aether, increasing all your arcane damage by and ignoring {{ctl|100%|17|50%|raw}} arcane resistance of your targets.
 
 At level 5 it allows {{c|Aegis}} spells to be used while in {{t|Aether Avatar}} form.
 }}

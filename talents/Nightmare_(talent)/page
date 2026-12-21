@@ -10,7 +10,7 @@
 |cooldown=8
 |use_speed=Mind
 |desc=
-Puts targets in a radius 7 cone into a nightmarish sleep for {{cts|2.5|4.5}} turns (round down), rendering them unable to act.  Every {{ctmd|5|25}} points of damage the target suffers will reduce the effect duration by one turn.
+Puts targets in a radius 7 cone into a nightmarish sleep for {{cts|2.5|4.5}} turns, rendering them unable to act.  Every {{ctmd|5|25}} points of damage the target suffers will reduce the effect duration by one turn.
 
 Each turn, they'll suffer {{ctmd|10|50}} {{darkness}} damage.  This damage will not reduce the duration of the effect.
 

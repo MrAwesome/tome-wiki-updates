@@ -12,11 +12,11 @@ Fills the air around you with reactive currents of furnace-like heat.
 
 If you have a gem or mindstar in your psionically wielded slot, this will do {{ctmd|10|40}} Fire damage to all who approach. 
 
-All damage done by the aura will drain one point of energy per (9 + Talent Level) points of damage dealt.
+All damage done by the aura will drain one point of energy per points of damage dealt.
 
 If you have a conventional weapon in your psionically wielded slot, this will add {{ctmd|10|40}} Fire damage to its hits.
 
-When deactivated, if you have at least 6.67 energy, a massive spike of thermal energy is released as a conical blast (radius 6) of superheated air. Anybody caught in it will suffer up to (10 * {{ctmd|10|40}}) fire damage over 3 turns.
+When deactivated, if you have at least 6.67 energy, a massive spike of thermal energy is released as a conical blast (radius 6) of superheated air. Anybody caught in it will suffer up to fire damage over 3 turns.
 
 Activating the aura takes no time but de-activating it does.
 

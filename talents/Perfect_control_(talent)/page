@@ -9,4 +9,4 @@
 |cost=15 Psi
 |cooldown=50
 |use_speed=1 turn
-|desc=Encase your body in a sheath of thought-quick forces, allowing you to control your body's movements directly without the inefficiency of dealing with crude mechanisms like nerves and muscles. Increases Accuracy by (15 + talent_level * (1-9)) and critical strike chance by (7.5 + talent_level * (1-9) / 2)% for (6, 7, 8, 9, 10) turns.}}
+|desc=Encase your body in a sheath of thought-quick forces, allowing you to control your body's movements directly without the inefficiency of dealing with crude mechanisms like nerves and muscles. Increases Accuracy by and critical strike chance by for turns.}}

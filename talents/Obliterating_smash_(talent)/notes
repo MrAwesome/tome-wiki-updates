@@ -1,0 +1,1 @@
+(3 + math.ceil((self.is_destroyer or 0)/4))

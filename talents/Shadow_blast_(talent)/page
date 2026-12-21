@@ -10,7 +10,7 @@
 |cooldown=10
 |use_speed=Spell
 |desc=
-Invokes a blast of shadows that deals {{ctspd|10|120}} darkness damage, and leaves a radius 3 field that does {{ctspd|10|120}}/2 darkness damage per turn for {{cts|2.8|6}} turns (maximum 9).
+Invokes a blast of shadows that deals {{ctspd|10|120}} darkness damage, and leaves a radius 3 field that does darkness damage per turn for {{cts|2.8|6}} turns.
 
 The damage dealt will increase with your Spellpower.
 }}

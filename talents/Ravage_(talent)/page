@@ -10,7 +10,7 @@
 |desc=
 Ravages the target with distortion, inflicting {{ctmd|10|50}} physical damage each turn for {{cts|5|9}} turns.
 
-This damage will distort affected targets, decreasing physical resistance by (''number of talent points in {{c|Distortion}}'')% and rendering them vulnerable to distortion effects for 2 turns.
+This damage will distort affected targets, decreasing physical resistance by and rendering them vulnerable to distortion effects for 2 turns.
 
 If the target is already distorted when Ravage is applied, the damage will be increased by 50% and the target will lose one beneficial physical effect or sustain each turn.
 

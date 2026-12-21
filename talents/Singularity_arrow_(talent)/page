@@ -12,7 +12,7 @@
 |desc=
 Fire an arrow for {{ctwd|100|150%}} weapon damage.  When the arrow reaches its destination or hits a target it will draw in all other targets in a radius of {{cts|2.3|3.3}} and inflict {{ctspd|25|230|PM}} physical damage.
 
-Each target moved beyond the first increases the damage {{ctspd|25|230|PM}}/8 (up to {{ctspd|25|230|PM}}/2 bonus damage).
+Each target moved beyond the first increases the damage (up to bonus damage).
 
 Targets take reduced damage the further they are from the epicenter (20% less per tile).
 

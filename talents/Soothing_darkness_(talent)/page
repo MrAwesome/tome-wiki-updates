@@ -11,5 +11,5 @@ You have a special affinity for darkness and shadows.
 
 When standing in an unlit grid, the minimum range to your foes for activating stealth or for maintaining it after a Shadow Dance is reduced by {{cTL|10|2|5}}.
 
-While stealthed, your life regeneration is increased by {{cSS|Cun|0.5|5|0.75}} + {{cTS|0.5|5|0.75}} and your stamina regeneration is increased by {{cTS|1|2.5}}. The regeneration effects persist for 3 turns (4 at Talent Level 3) after exiting stealth, with 5 times the normal life regeneration rate.
+While stealthed, your life regeneration is increased by {{cSS|Cun|0.5|5|0.75}} + {{cTS|0.5|5|0.75}} and your stamina regeneration is increased by {{cTS|1|2.5}}. The regeneration effects persist for 3 turns after exiting stealth, with 5 times the normal life regeneration rate.
 }}

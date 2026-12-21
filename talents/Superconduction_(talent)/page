@@ -11,9 +11,9 @@
 |cost=10 Steam + 10 Psi
 |cooldown=5
 |use_speed=Mind
-|desc=Call a streak of lightning on your target, dealing {{CTMD|25|400}}/3 to {{CTMD|25|400}} {{lightning}} damage.
+|desc=Call a streak of lightning on your target, dealing to {{CTMD|25|400}} {{lightning}} damage.
 
-If it is wet the lightning propagates to all foes in radius {{CTL|4|1|3.3}}(round up), doing the same damage to each.
+If it is wet the lightning propagates to all foes in radius {{CTL|4|1|3.3}}, doing the same damage to each.
 
 All affected foes are seared for 4 turns, reducing their fire resistance by {{CTS|15|40%}} and and mind save by {{CTS|15|40%}}.
 

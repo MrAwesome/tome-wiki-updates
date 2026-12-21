@@ -6,5 +6,5 @@
 |require={{TalentReq/CursedCunReq2}}
 |use_mode=Passive
 |desc=
-Enhance your Gesture of Pain with a malicious curse that causes any victim that is struck to have all resistances lowered by (-6 + √ Talent Level)% for 5 turns.
+Enhance your Gesture of Pain with a malicious curse that causes any victim that is struck to have all resistances lowered by for 5 turns.
 }}

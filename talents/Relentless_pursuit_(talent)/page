@@ -13,9 +13,9 @@ Children will hear of your relentlessness in song for years to come.
 
 When activated, this ability reduces the duration of all active detrimental effects by 20% of your associated save value or 2, whichever is greater:
 
-Physical effect durations -(MAX(2, physical save/5)) turns
+Physical effect durations turns
 
-Magical effect durations -(MAX(2, spell save/5)) turns
+Magical effect durations turns
 
-Mental effect durations -(MAX(2, mental save/5)) turns
+Mental effect durations turns
 }}

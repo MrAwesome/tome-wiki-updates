@@ -8,7 +8,7 @@
 |cost=20 Stamina
 |cooldown=5
 |desc=
-Channel raw magical energy into your melee attacks; each blow you land will do an additional (2 + {{ctspd|2|50}}) darkness damage and cost 2 mana.
+Channel raw magical energy into your melee attacks; each blow you land will do an additional darkness damage and cost 2 mana.
 
 The damage will improve with your Spellpower.
 }}

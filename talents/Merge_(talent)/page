@@ -11,7 +11,7 @@
 |travel_speed=Instantaneous
 |use_speed=Mind
 |desc=
-Target a nearby shadow, and command it to merge into a nearby enemy, reducing their damage by (100 * Talent Level)% for 5 turns.
+Target a nearby shadow, and command it to merge into a nearby enemy, reducing their damage by for 5 turns.
 
 Killing your shadow releases some of your inner hatred restoring 8 Hate to yourself.
 }}

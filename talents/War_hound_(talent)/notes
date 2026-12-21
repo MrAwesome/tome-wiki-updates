@@ -1,0 +1,4 @@
+It will receive the following stats:
+*Strength: 15 + {{cts|2|10|0.75}} + 2 * Mindpower * {{cts|0.2|1|0.75}}
+*Dexterity: 15 + {{cts|2|10|0.75}} + 2 * Mindpower * {{cts|0.2|1|0.75}}
+*Constitution: 15

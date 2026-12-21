@@ -8,5 +8,5 @@
 |desc=
 Your {{t|Throw Bomb}} now affects an area of radius {{cts|2|6|raw}}.
 
-Explosion damage may increase by (100 / (6 - Raw Talent Level) )% if the explosion is not contained, to ( 194 * Log<sub>10</sub>(2 * Radius + 1) / (6 - Raw Talent Level) )% if the area of effect is confined.
+Explosion damage may increase by if the explosion is not contained, to if the area of effect is confined.
 }}

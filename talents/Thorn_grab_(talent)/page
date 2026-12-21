@@ -16,7 +16,6 @@ Thorny vines will grab the target, slowing it by {{ctl|100%|20|45%}} and dealing
 
 Damage will increase with your Mindpower. 
 
-If you have two mindstars equipped, the damage will be further multiplied by (1 + (Sum of Mindstar Base Damages) / 50).
 |avail.shops=[[Zigur]] ([[Age of Ascendancy]]) via [[Talent#Additional Talent Sources|purchasing]] {{c|Mindstar Mastery}}
 |avail.escorts=[[Escorts#Alchemist_.28Arcane.29|Alchemist (Arcane)]] ([[Escorts#Betraying_to_Zigur|Betray Escort to Zigur]]), +1 to talent or via revealing the locked {{c|Mindstar Mastery}} category
 }}

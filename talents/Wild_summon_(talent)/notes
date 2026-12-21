@@ -1,0 +1,24 @@
+The chance diminishes to 66% of its existing value each turn.
+
+(replaces the normal Flamespit)
+
+**Gains new talents {{t|Lightning Spit}}, {{t|Acid Spit}}, and {{t|Poison Spit}}, which are identical to their corresponding breaths except for targeting, and share their cooldowns with their corresponding breaths.
+
+{{t|Winter's Grasp}}
+
+{{t|Antimagic Zone}}
+
+{{t|Total Thuggery}}
+
+{{t|Mitotic Split}}
+
+{{t|Rush}}
+
+{{t|Disarm}}
+
+{{t|Battle Call}}
+
+*{{t|Spider}}: Can use Infusion: Insidious Poison to deal (60 * Talent Level) nature damage over 7 turns at range 6, reducing healing by 60%, with a cooldown of 12 turns.
+**This uses the effective level of the Spider talent, not the raw talent level.
+
+For each type of wild creature, the level of the new talent(s) equals the raw level of the summon talent. The exception is the wild Spider, whose scaling is described above.

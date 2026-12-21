@@ -6,7 +6,7 @@
 |require={{TalentReq/CursedLevReq3}}
 |use_mode=Passive
 |desc=
-Each melee hit gives you a chance to outmaneuver your marked prey, lowering their highest statistic by (4.3 * √ Talent Level) and physical resistance by {{cl|√ Talent Level|100%|8|1|17.9%|2.23}}.
+Each melee hit gives you a chance to outmaneuver your marked prey, lowering their highest statistic by and physical resistance by {{cl|√ Talent Level|100%|8|1|17.9%|2.23}}.
 
 Subject to your effectiveness against the marked prey:
 *Your chance to outmaneuver targets of your marked sub-type is {{cl|√ Talent Level|100%|10|1|22.3%|2.23}}.

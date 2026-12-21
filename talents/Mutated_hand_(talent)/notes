@@ -1,0 +1,10 @@
+sqrt(({{gtl|1|5}})/5)*50%
+
+*Damage Type: Darkenss
+*Uses Stats: 100% Mag
+*Damage Min: {{cts|10|40}}
+*Damage Range: 1.4
+*Physical Crit. Chance: {{ctl|25|2|12}}
+*Speed: physspeed = 1
+
+(This attack doesn't count as a proc and doesn't benefit from the staff accuracy bonus.)

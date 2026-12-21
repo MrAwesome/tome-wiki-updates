@@ -9,7 +9,7 @@
 |desc=
 The fungus on your body allows regeneration effects to last longer.
 
-Each time you gain a beneficial effect with the regeneration subtype you increase its duration by min(150%, {{CTMD|1|100%}}) + 1 rounded up.
+Each time you gain a beneficial effect with the regeneration subtype you increase its duration by + 1 rounded up.
 
 The effect will increase with your Mindpower.
 |avail.classes=[[Oozemancer]], [[Wyrmic]]

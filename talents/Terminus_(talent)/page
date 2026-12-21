@@ -11,7 +11,7 @@
 |cooldown = 15
 |use_speed = Spell
 |desc = 
-Shatter the spacetime continuum around yourself, inflicting {{ctspd|20|180}} temporal damage to all targets within radius 10. Any {{t|atrophy}} stacks will be consumed to steal time from your victims, inflicting an additional 1/6 of temporal damage and granting you ({{cts|15|70}} / 10)% of a turn per stack (but no more than 3 turns).
+Shatter the spacetime continuum around yourself, inflicting {{ctspd|20|180}} temporal damage to all targets within radius 10. Any {{t|atrophy}} stacks will be consumed to steal time from your victims, inflicting an additional of temporal damage and granting you of a turn per stack (but no more than 3 turns).
 
 The damage will scale with your Spellpower.
 }}

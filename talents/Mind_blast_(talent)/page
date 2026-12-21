@@ -9,7 +9,7 @@
 |cooldown=15
 |use_speed=Spell
 |desc=
-Let out a mental cry that shatters the will of your targets within radius 10, dealing {{ctspd|1|100}} darkness damage and confusing ({{cts|20|45%}} to act randomly) them for a duration of {{cs|(0.05 * Cun + Talent Level)|2|0|12|10}} (maximum 10 turns).
+Let out a mental cry that shatters the will of your targets within radius 10, dealing {{ctspd|1|100}} darkness damage and confusing ({{cts|20|45%}} to act randomly) them for a duration of {{cs|(0.05 * Cun + Talent Level)|2|0|12|10}}.
 
 The damage will improve with your spellpower and the duration will improve with your Cunning.
 }}

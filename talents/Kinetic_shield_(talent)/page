@@ -11,7 +11,7 @@
 |desc=
 Surround yourself with a shield that will absorb {{ctl|100%|20|55%}} of any physical/acid/nature/temporal attack, up to a maximum of {{ctmd|20|100}} damage per attack.
 
-Every time your shield absorbs damage, you convert some of the attack into energy, gaining two points of Psi, plus an additional point for every (100 - {{ctmd|40|50}}) points of damage absorbed, up to a maximum (2 + {{cts|0.3|1}}) points each turn.
+Every time your shield absorbs damage, you convert some of the attack into energy, gaining two points of Psi, plus an additional point for every points of damage absorbed, up to a maximum points each turn.
 
 At talent level 3, when you de-activate the shield twice the absorbed damage in the last 3 turns is released as a full psionic shield (absorbing all damage).
 

@@ -12,7 +12,7 @@
 |travel_speed=Instantaneous
 |use_speed=Weapon
 |desc=
-Fire an arrow tipped with a smoke bomb inflicting {{cTWD|110|190%}} damage and creating a radius {{cTS|1|2.7}} cloud of thick, disorientating smoke. Those caught within will be confused (power 50%) and have their vision range reduced by {{cTS|1|6|log|0|4}} for 5 turns.
+Fire an arrow tipped with a smoke bomb inflicting {{cTWD|110|190%}} damage and creating a radius {{cTS|1|2.7}} cloud of thick, disorientating smoke. Those caught within will be confused and have their vision range reduced by {{cTS|1|6|log|0|4}} for 5 turns.
 
 The distraction caused by this effect reduces the cooldown of your Concealment by {{cTS|2|8}} turns. If the cooldown is reduced to 0, you instantly activate Concealment regardless of whether foes are too close.
 

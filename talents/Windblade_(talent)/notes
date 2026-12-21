@@ -1,0 +1,3 @@
+As Windblade projects a melee attack, it can trigger melee only on-hit abilities.
+
+The disarm effect can be prevented by disarm resistance or immunity, but will otherwise ignore physical saves.

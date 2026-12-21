@@ -8,6 +8,6 @@
 |cooldown={{ctl|10|45|25}}
 |use_speed=0
 |desc=
-Call upon nature to regenerate your body for (6+max(Will;Con*0,6)) life every turn and increase healing mod by {{ctl|50%|15|30%}} for 8 turns.
+Call upon nature to regenerate your body for life every turn and increase healing mod by {{ctl|50%|15|30%}} for 8 turns.
 		The life healed will increase with your Willpower or Constitution (whichever is higher).
 }}

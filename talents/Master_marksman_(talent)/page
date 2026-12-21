@@ -7,7 +7,7 @@
 |require=Dex (18, 24, 30, 36, 42)
 |use_mode=Passive
 |desc=
-Increases Physical Power by (10 * Talent Level) and increases weapon damage by (22.36 * √ Talent Level)% when using bows or slings, as well as your reload rate by {{cTS|0|2.7|log}}.
+Increases Physical Power by and increases weapon damage by when using bows or slings, as well as your reload rate by {{cTS|0|2.7|log}}.
 
 In addition, your Shoot has a 15% chance to mark targets on hit.
 

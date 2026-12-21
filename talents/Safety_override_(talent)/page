@@ -16,5 +16,5 @@
 
 '''{{t|Shockstaff}}''': Drive your staff into the ground, discharging all remaining power to deal {{cts|1250|250%}} shockstaff damage as lightning in radius {{cts|2|4.5}}. Those struck will be knocked back {{cts|5|10}} tiles, and if they strike a wall they will emit a static pulse dealing {{ctstmd|20|200}} {{lightning}} damage in radius 1 and stunning them for 5 turns.
 
-'''{{t|Boltgun}}''': Overcharge your boltgun, firing a single deadly bolt dealing {{cts|150|250%}} steamgun damage as {{acid}} in a piercing line (steamgun range). For each negative physical, magical, or mental effect on the target, they take an additional {{cts|5|20%}} damage (to a maximum of {{cts|25|100%}}) and the duration of each negative effect is increased by {{cts|2|4.5}} turns.
+'''{{t|Boltgun}}''': Overcharge your boltgun, firing a single deadly bolt dealing {{cts|150|250%}} steamgun damage as {{acid}} in a piercing line. For each negative physical, magical, or mental effect on the target, they take an additional {{cts|5|20%}} damage (to a maximum of {{cts|25|100%}}) and the duration of each negative effect is increased by {{cts|2|4.5}} turns.
 }}

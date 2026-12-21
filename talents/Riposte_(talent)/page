@@ -10,8 +10,6 @@ Improves your ability to perform counterstrikes after blocks in the following wa
 
 Allows counterstrikes after incomplete blocks.
 
-Increases the duration of the counterstrike debuff on attackers by {{cts|0.15|1.15}} turns.
-
 Increases the number of counterstrikes you can perform on a target while they're vulnerable by {{cts|0.15|1.15}}.
 
 Increases the crit chance of counterstrikes by {{ctid|Dex|10|50}}. This increase scales with your Dexterity.

@@ -13,8 +13,8 @@ Summon a Turtle to distract your foes. Turtles are resilient, but not very power
 The Turtle will last for a duration of {{cs|(Talent Level)|5|0|10|5}}.
 
 It will receive the following stats:
-*Dexterity: 10 + {{cts|2|10|0.75}}
-*Constitution: 15 + 2.1 * Mindpower * {{cts|0.2|1|0.75}}
+*Dexterity:
+*Constitution:
 *Willpower: 18
 
 Your summons inherit some of your stats: increased damage %, stun/pin/confusion/blindness resistance, armour penetration.

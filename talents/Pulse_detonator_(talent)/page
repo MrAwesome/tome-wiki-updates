@@ -9,7 +9,7 @@
 |cooldown=12
 |cost=25 Steam
 |range=6
-|desc=Sends a pulse detonator to the target. Upon arrival it explodes in radius 4 cone, dealing {{ctstmd|20|230}} physical damage, knocking back foes by 3 and dazing them for (math.floor(TalentLevel / 2) * 2 + 1) turns.
+|desc=Sends a pulse detonator to the target. Upon arrival it explodes in radius 4 cone, dealing {{ctstmd|20|230}} physical damage, knocking back foes by 3 and dazing them for turns.
 
 Damage increases with your steampower.
 }}

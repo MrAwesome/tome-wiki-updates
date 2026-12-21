@@ -13,8 +13,8 @@ Summon a Jelly to attack your foes. Jellies do not move, but your equilibrium wi
 The Jelly will last for a duration of {{cs|(Talent Level)|5|0|10|5}}.
 
 It will receive the following stats:
-*Strength: 10 + {{cts|2|10|0.75}}
-*Constitution: 10 + 1.8 * Mindpower * {{cts|0.2|1|0.75}}
+*Strength:
+*Constitution:
 
 Your summons inherit some of your stats: increased damage %, stun/pin/confusion/blindness resistance, armour penetration.
 

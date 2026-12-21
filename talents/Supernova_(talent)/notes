@@ -1,0 +1,5 @@
+{{cs|({{gtl|1|5}} * Negative energy)|1|0|4|1000}}
+
+{{ctspd|40|260}} * (0.5 + Negative energy / 100)
+
+{{cs|({{gtl|1|5}} * Negative energy)|2|0|8 turns|1000}}

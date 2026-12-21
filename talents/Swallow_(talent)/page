@@ -11,11 +11,11 @@
 |desc=
 Attack the target for {{ctwd|160|250%}} nature weapon damage.
 
-If the attack brings your target's life low enough (see below) or kills it, you can try to swallow it, killing it automatically and regaining (2 * Target Level + 5) life while reducing your equilibrium by (Target Level + 5).
+If the attack brings your target's life low enough (see below) or kills it, you can try to swallow it, killing it automatically and regaining life while reducing your equilibrium by.
 
 The chance to swallow depends on your talent level and the relative size of the target.
 
-The maximum percentage of life the target may have to still be swallowed is {{cl|(Talent Level * (Self [[Size]] / Target Size))|50%|13|1|25%|5}}.
+The maximum percentage of life the target may have to still be swallowed is.
 
 The swallow attempt checks your physical power against the target's physical save.
 

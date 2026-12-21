@@ -14,7 +14,7 @@ In a pure display of power, you project a ranged melee attack, doing {{ctwd|90|2
 
 If the target is outside of melee range, you have a chance to project a second attack against it for {{ctl|100%|40|65%}} of the damage of the first attack.
 
-The second strike chance is {{cl|(Target Range * Talent Level)|100%|15|4|70%|50}}.
+The second strike chance is.
 
 The range will increase with your Strength.
 }}

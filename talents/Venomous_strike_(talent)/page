@@ -15,7 +15,7 @@ You strike your target with your melee or ranged weapon, doing {{cTWD|120|210%}}
 *{{t|Insidious Poison}} - Applies a standard poison that deals {{ctstd|Cun|50|550}} nature damage over 5 turns.<br>
 *{{t|Crippling Poison}} - Places {{cTS|1|4|log}} talents on cooldown for {{cTS|1.5|6|log}} turns.<br>
 *{{t|Leeching Poison}} - Heals you for {{ctstd|Cun|50|550}}.<br>
-*{{t|Volatile Poison}} - Deals a further 0.6 * {{ctstd|Cun|50|550}} nature damage to foes in a radius {{cTS|1|4|log}} ball.<br>
+*{{t|Volatile Poison}} - Deals a further nature damage to foes in a radius {{cTS|1|4|log}} ball.<br>
 
 Learning this talent in addition to the Throwing Knives talent allows you to learn the [[Venomous throw (talent)|Venomous Throw]] talent, which can be used to throw poisoned daggers at your foes, but is put on cooldown when this talent is used.
 }}

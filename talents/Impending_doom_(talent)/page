@@ -12,10 +12,6 @@
 |desc=
 Your target's doom draws near. Its healing factor is reduced by 80%, and it will take frostdusk damage over 10 turns.
 
-The total damage dealt is the lower of...
-: ... a percentage of remaining life equal to {{cl|{{ctspd|10|100}}|150%|50|0|117%|67}}
-: ... or 200 + {{ctspd|28|850}}
-
 This spell is so powerful that every 3 turns it tears a part of the target's soul, generating one soul for you.
 
 The damage will increase with your Spellpower.

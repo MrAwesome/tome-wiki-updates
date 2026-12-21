@@ -15,7 +15,7 @@ Each turn, a foe within range {{ctl|6|1|3}} will be struck by lightning and be d
 
 In addition, damage to your health will energize you.
 
-At the start of each turn in which you have lost at least 20% of your maximum life since your last turn, you will gain (50 + 0.1 * {{ctspd|5|500}})% of a turn.
+At the start of each turn in which you have lost at least 20% of your maximum life since your last turn, you will gain of a turn.
 
 The effects increase with your Spellpower.
 }}

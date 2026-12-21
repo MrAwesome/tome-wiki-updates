@@ -11,7 +11,7 @@
 |desc=
 You seek balance between fire and cold based on your current Psi level.
 
-You blast your foes with ({{ctmd|50|150}} * 2 * Percentage of Current Psi Available) Fire damage, ({{Ctmd|50|150}} * Percentage of Current Psi Depleted) Cold damage, in a radius {{Cts|2|4}} ball.
+You blast your foes with Fire damage, Cold damage, in a radius {{Cts|2|4}} ball.
 
 This sets your current Psi to half of your maximum Psi.
 

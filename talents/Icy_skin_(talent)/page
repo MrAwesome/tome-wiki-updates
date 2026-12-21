@@ -9,7 +9,7 @@
 |cost=30 Equilibrium
 |range=10
 |desc=
-Your skin forms icy scales, damaging anyone that hits you for (0.1 * {{ctstd|Wil|10|700}}) cold damage and increasing your Armour by (0.1 * {{ctstd|Wil|6|600}}).
+Your skin forms icy scales, damaging anyone that hits you for cold damage and increasing your Armour by.
 
 Each point in cold drake talents also increases your cold resistance by 1%.
 

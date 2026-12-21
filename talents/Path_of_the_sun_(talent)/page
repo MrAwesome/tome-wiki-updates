@@ -9,7 +9,7 @@
 |cost=-20 Positive
 |cooldown=15
 |desc=
-A path of sunlight appears in front of you for 5 turns. All foes standing inside take (0.2 * {{ctspd|10|310}}) Light damage per turn.
+A path of sunlight appears in front of you for 5 turns. All foes standing inside take Light damage per turn.
 
 While standing in the path, your movement takes no time and can not trigger traps.
 

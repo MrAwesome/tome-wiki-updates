@@ -8,6 +8,6 @@
 |require=Str (18, 24, 30, 36, 42)
 |use_mode=Passive
 |desc=
-Increases Physical Power by {{gtl|10|50}} and increases weapon damage by (22.36 * √Talent Level)% when using steamsaws.
+Increases Physical Power by {{gtl|10|50}} and increases weapon damage by when using steamsaws.
 
 }}

@@ -1,0 +1,7 @@
+(3 + ceil(talent_level))
+
+(10 + 5 * talent_level)%
+
+(ceil(3.3 + 1.7 * sqrt(talent_level)))
+
+(90-200)%

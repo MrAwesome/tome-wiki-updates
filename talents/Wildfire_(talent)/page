@@ -8,5 +8,5 @@
 |cost=50 Mana
 |cooldown=30
 |desc=
-Surround yourself with Wildfire, increasing all your fire damage by (2 * Raw Talent Level)%, ignoring {{ctl|100%|17|50%}} fire resistance of your targets and reducing self-inflicted fire damage by (14 * Talent Level)%.
+Surround yourself with Wildfire, increasing all your fire damage by, ignoring {{ctl|100%|17|50%}} fire resistance of your targets and reducing self-inflicted fire damage by.
 }}

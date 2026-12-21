@@ -1,0 +1,5 @@
+''From Lua:
+*Resist all: min(50,self);
+*Armor: self
+*Hardiness: 60
+''

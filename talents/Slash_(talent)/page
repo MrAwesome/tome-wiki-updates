@@ -7,7 +7,7 @@
 |cooldown=8
 |cost=2 Hate
 |desc=
-You slash wildly at your target for (100 + 0.3 * {{ctid|Str|30|150|0.4}})% (at 0 Hate) to (100 + {{ctid|Str|30|150|0.4}})% (at 100+ Hate) damage.
+You slash wildly at your target for (at 0 Hate) to (at 100+ Hate) damage.
 
 At level 3, any wound you inflict with this carries a part of your curse, reducing the effectiveness of healing by {{cl|√ (Talent Level - 2)|100%|0|0|26%|1.73}}.
 

@@ -1,0 +1,10 @@
+(5 + {{ctmd|5|35}})
+
+(10 + {{ctmd|3|25}})%
+
+(max 50%)
+
+If you have two mindstars equipped, then:
+
+* Damage will be multiplied by (1 + (Sum of Mindstar Base Damages) / 50 )
+* Avoidance chance will be multiplied by (1 + (Sum of Mindstar Base Damages) / 112.5).

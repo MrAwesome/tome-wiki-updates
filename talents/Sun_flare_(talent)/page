@@ -9,7 +9,7 @@
 |cooldown=12
 |use_speed=Spell
 |desc=
-Invokes the Sun to cause a flare within radius {{cts|2.5|4.5}} (max 8), blinding your foes for 4 turns and lighting up the area (for the same radius and duration).
+Invokes the Sun to cause a flare within radius {{cts|2.5|4.5}}, blinding your foes for 4 turns and lighting up the area.
 
 All enemies effected will take {{ctspd|10|250}} light damage.
 

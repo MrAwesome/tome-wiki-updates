@@ -1,0 +1,5 @@
+The Physical damage is equal to (Str * Power Factor * Talent Factor / 1.5), where
+:Power Factor = 0.2 + 0.253 * √ ( Physical Power + 15 + 0.3 * Helm Value * √ Helm Quality )
+:Helm Value = gold value of helm, divided by 2 if non-metallic
+:Helm Quality = 1 if normal or lore, 2 if normal ego, 3 if greater ego, 4 if artifact
+:Talent Factor = 1 + 0.316 * √ ( Talent Level + Helm Material Level )

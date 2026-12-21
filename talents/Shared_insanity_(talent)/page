@@ -8,6 +8,6 @@
 |use_mode=Passive
 |desc=
 You establish a powerful mental link with your worm that walks.
-		As long as you remain within radius 3 of your worm that walks each of you gains floor({{cts|15|25}}) all resistance for 5 turns.
-		Additionally, your worm that walks permanently gains an inscription slot every 2 raw talent levels floor(({{gtl|1|5|raw}})/2).
+		As long as you remain within radius 3 of your worm that walks each of you gains all resistance for 5 turns.
+		Additionally, your worm that walks permanently gains an inscription slot every 2 raw talent levels.
 }}

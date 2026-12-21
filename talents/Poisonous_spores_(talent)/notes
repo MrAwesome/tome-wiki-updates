@@ -1,0 +1,5 @@
+The random poison is chosen from four options
+* '''Spydric Poison''': pins enemy in place
+* '''Insidious Poison''': reduces healing factor by {{ctl|100%|25|40%}}
+* '''Crippling Poison''': {{ctl|100%|7|12%}} chance to fail talent use
+* '''Numbing Poison''': reduces all damage by {{ctl|100%|12.5|25%}}

@@ -17,9 +17,4 @@ Each turn the mouth will draw all enemies in radius 10 2 spaces towards itself.
 
 Its bonus life depends on your Constitution stat and talent level. Many other stats will scale with level.
 
-''From Lua:
-*Resist all: min(50,self);
-*Armor: self
-*Hardiness: 60
-''
 }}

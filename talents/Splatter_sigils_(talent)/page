@@ -11,7 +11,7 @@
 |cooldown = 20
 |use_speed = Mind
 |desc = 
-When you kill an enemy, their death forms a cursed magical pattern on the ground. This creates a circle of radius {{cts|1.5|3}} (max 5) which blinds enemies and deals them {{ctspd|4|30}} light damage, while giving you 2 positive energy per turn. The circle lasts for {{cts|4|8}} (max 10) turns.
+When you kill an enemy, their death forms a cursed magical pattern on the ground. This creates a circle of radius {{cts|1.5|3}} which blinds enemies and deals them {{ctspd|4|30}} light damage, while giving you 2 positive energy per turn. The circle lasts for {{cts|4|8}} turns.
 
 The damage will increase with your Spellpower.
 

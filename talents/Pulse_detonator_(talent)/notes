@@ -1,0 +1,1 @@
+(math.floor(TalentLevel / 2) * 2 + 1)

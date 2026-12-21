@@ -10,7 +10,5 @@
 |desc=
 Release a powerful shout, doing physical damage in a radius {{CTS|4|8}} cone in front of you.
 
-The damage dealt is {{CS|(Str * Talent Level)|60|10|267|500}}.
-
 At level 5 the shout is so strong it shatters all incoming projectiles caught inside.
 }}

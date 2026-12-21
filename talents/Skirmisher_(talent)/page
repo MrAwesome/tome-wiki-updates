@@ -9,7 +9,7 @@
 |use_speed=Instant
 |desc=
 Orcs have seen countless battles, and won many of them.
-You revel in the defeat of your foes, gaining {{ctstd|Con|3|10%}} + 5% damage resistance for 2 turns each time you kill an enemy.
+You revel in the defeat of your foes, gaining damage resistance for 2 turns each time you kill an enemy.
 
 The resistance will scale with your talent level and Constitution.
 

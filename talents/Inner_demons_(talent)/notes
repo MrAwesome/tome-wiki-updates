@@ -1,0 +1,12 @@
+If the demon materializes, it will attack the target for 10 turns before disappearing.
+
+The chance of a demon surfacing is {{cl|{{ctmd|15|30}}|100%|0|0|21%|21}}.
+
+The demon is an exact copy of the target, except for the following attributes:
+*Max life will be 50% of target's max life divided by the target's [[Rank]]
+*All damage penalized by -50%
+*Will never flee
+*Cannot use {{t|Summon}} and {{t|Multiply}}
+*Cannot use any talent that is prohibited for NPCs
+
+You will gain full experience points for any kills made by the demon.

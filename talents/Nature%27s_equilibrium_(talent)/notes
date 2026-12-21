@@ -1,0 +1,3 @@
+(50 + {{ctmd|5|250}})
+
+If you have two mindstars equipped, then the maximum heal will become (50 + {{ctmd|5|250}} * (1 + (Sum of Mindstar Base Damages) / 50 ) ).

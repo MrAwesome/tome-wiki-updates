@@ -1,0 +1,5 @@
+(50 + 1.7 * Strength)
+
+The damage dealt by Irresistible Sun increases with proximity, growing linearly from 100% of base damage at range 5 to a maximum of 150% base damage at range 1.
+
+The pull effect is applied before the damage.

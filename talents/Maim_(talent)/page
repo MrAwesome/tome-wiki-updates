@@ -6,4 +6,4 @@
 |cost=10 stamina
 |cooldown=12
 |use_speed=1 turn
-|desc=Grapples the target and inflicts X physical damage. If the target is already grappled, the target will be maimed as well, reducing damage by X and global speed by 30% for 3-8 turns (2+talent_level, rounded down). The grapple effects will be based off your Grapple talent, if you have it, and the damage will scale with your Physical Power.}}
+|desc=Grapples the target and inflicts X physical damage. If the target is already grappled, the target will be maimed as well, reducing damage by X and global speed by 30% for 3-8 turns. The grapple effects will be based off your Grapple talent, if you have it, and the damage will scale with your Physical Power.}}

@@ -7,7 +7,7 @@
 |category={{c|Psionic fog}}
 |require={{TalentReq/PsiWilReq4}}
 |use_mode=Passive
-|cooldown={{CTS|15|7}}(no less than 3)
+|cooldown={{CTS|15|7}}
 |desc=While inside a psionic fog the quantum state of space is warped by your powerful tech-augmented psionic powers.
 
 When you would get hit you instead find yourself in an adjacent location.

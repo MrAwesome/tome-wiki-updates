@@ -1,0 +1,3 @@
+This damage bonus can stack up to 5 times. The stack grows by at most 1 per turn whenever you deal acid damage to the target.
+
+The total damage bonus is equal to (0.45 * {{cts|5|15|0.75}} * √ Stack Level)%.

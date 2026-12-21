@@ -1,0 +1,5 @@
+{{ctspd|25|400}}/({{cts|5|10}})
+
+"depends on starting race"
+
+1+ceil(({{gtl|1|5}})*0,7)

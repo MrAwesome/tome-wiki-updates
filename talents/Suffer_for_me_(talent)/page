@@ -12,7 +12,7 @@
 |desc = 
 By creating an arcane link with your minion army you are able to redirect parts of any damage affecting you to them.
 
-Anytime you take damage (0.1 * {{ctspd|20|330}})% of it (max 40%) is instead redirected to a random minion within your aura of undeath.
+Anytime you take damage of it is instead redirected to a random minion within your aura of undeath.
 
 The minion takes 300% damage from that effect.
 

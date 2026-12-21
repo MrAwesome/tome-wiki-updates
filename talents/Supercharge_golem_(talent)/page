@@ -7,7 +7,7 @@
 |cost=20 Mana
 |cooldown={{ctl|0|24|20}}
 |desc=
-You activate a special mode of your golem, causing it to regenerate (60 + {{ctspd|15|450}}) life over 7 turns.
+You activate a special mode of your golem, causing it to regenerate life over 7 turns.
 
 If your golem was dead, it is instantly brought back to life with {{ctl|100%|27|55%}} life.
 

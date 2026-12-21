@@ -8,5 +8,5 @@
 |use_mode=Passive
 |desc=
 Each time you would take damage from someone else you gain one Spin, increasing your defense and saves by {{cts|2|8|0.75}} for three turns.
-This effect may occur once per turn and stacks up to three Spin (for a maximum bonus of {{cts|2|8|0.75}}*3).
+This effect may occur once per turn and stacks up to three Spin (for a maximum bonus of).
 }}

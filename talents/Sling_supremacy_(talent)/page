@@ -7,7 +7,7 @@
 |require=Dex (18,24,30,36,40)
 |use_mode=Passive
 |desc=
-Increases Physical Power by (10 * Talent Level) and increases weapon damage by (22.4 * √ Talent Level)% when using slings.
+Increases Physical Power by and increases weapon damage by when using slings.
 
 Also, increases your reload rate by {{cts|0|2.7|log}}.
 }}

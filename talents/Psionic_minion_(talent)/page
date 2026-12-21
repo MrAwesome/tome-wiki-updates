@@ -13,7 +13,7 @@
 |use_speed=Mind
 |desc=
 You imbue a part of your own mind into a body without actually taking its form.
-		The body will work as your minion for ceil({{cts|10|25}}) turns.
+		The body will work as your minion for turns.
 		Psionic minions can not heal in any way.
 		When the effect ends the body is permanently lost.
 }}
